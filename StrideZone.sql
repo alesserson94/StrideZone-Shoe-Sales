@@ -1,6 +1,3 @@
-select * from transactions;
-select * from stores;
-
 select
 right(t.store_id,3) as store_id,
 city,upper(state) as state,
